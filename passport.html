@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05070c">
+<title>Менің руымның паспорты — Жақайым</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05070c;--fg:#eef2f8;--mu:#9aa4b8;--ln:rgba(255,255,255,.1);--cd:rgba(255,255,255,.045);--a:#5eead4;--b:#8ab4ff;--c:#f5c27a;--g:linear-gradient(100deg,#5eead4,#8ab4ff,#f5c27a,#8ab4ff,#5eead4);--e:cubic-bezier(.22,1,.36,1);--h:"PT Serif",Georgia,"Times New Roman",serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,::before,::after{box-sizing:inherit;margin:0}
+html{height:100%;color-scheme:dark;background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
+body{height:100%;background:var(--bg);color:var(--fg);font:400 clamp(15px,1vw + 11px,18px)/1.55 "PT Sans","Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;background:linear-gradient(var(--ln) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,var(--ln) 1px,transparent 1px) 0 0/56px 56px;opacity:.35;-webkit-mask:radial-gradient(ellipse at 50% 40%,#000,transparent 72%);mask:radial-gradient(ellipse at 50% 40%,#000,transparent 72%)}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:1}
+.bl{position:fixed;border-radius:50%;filter:blur(90px);opacity:.36;pointer-events:none;z-index:0;translate:calc(var(--mx,0)*-46px) calc(var(--my,0)*-46px);transition:translate 1.6s var(--e)}
+.b1{width:48vmax;height:48vmax;left:-14vmax;top:-16vmax;background:#12707a;animation:fl 24s ease-in-out infinite alternate}
+.b2{width:42vmax;height:42vmax;right:-16vmax;bottom:-18vmax;background:#5b3a8f;animation:fl 30s ease-in-out infinite alternate-reverse}
+@keyframes fl{to{transform:translate(7vmax,5vmax) scale(1.14)}}
+#deck{position:relative;z-index:2;height:100%;overflow:hidden}
+.s{position:absolute;inset:0;display:flex;padding:clamp(18px,4vh,52px) clamp(18px,6vw,96px) 96px;overflow-y:auto;scrollbar-width:none;opacity:0;visibility:hidden;transform:translateX(7vw) scale(.94);filter:blur(6px);transition:opacity 1.2s var(--e),transform 1.5s var(--e),filter 1.2s var(--e),visibility 0s 1.4s}
+.s::-webkit-scrollbar{display:none}
+.s.p{transform:translateX(-7vw) scale(1.05)}
+.s.on{opacity:1;visibility:visible;transform:none;filter:none;transition-delay:0s}
+.w{margin:auto;width:100%;max-width:1060px}
+h1,h2{font-family:var(--h);font-weight:700;line-height:1.1;letter-spacing:-.01em}
+h1{font-size:clamp(34px,7.2vw,84px)}
+h2{font-size:clamp(26px,4.4vw,48px)}
+h3{font:700 1.1em/1.25 var(--h);margin-bottom:4px}
+p{color:var(--mu)}
+.k{color:var(--a);font-size:.92em;font-weight:700;letter-spacing:.04em;margin-bottom:12px}
+.t{background:var(--g);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 9s ease-in-out infinite alternate}
+@keyframes sh{to{background-position:100% 0}}
+.ld{font-size:clamp(16px,1.5vw + 9px,22px);max-width:620px;margin:20px 0 26px}
+.au{display:inline-flex;flex-direction:column;gap:2px;padding:12px 22px;border-left:3px solid var(--a);background:linear-gradient(90deg,rgba(94,234,212,.12),transparent)}
+.au span{font-size:.85em;color:var(--mu)}
+.au b{font:700 clamp(22px,3vw,32px)/1.2 var(--h)}
+.ht{margin-top:26px;font-size:.84em}
+.cap{margin-top:18px;font-size:.92em;max-width:800px}
+.c{position:relative;overflow:hidden;border:1px solid var(--ln);background:var(--cd);border-radius:18px;padding:clamp(14px,2vw,24px);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.c::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(260px circle at var(--x,50%) var(--y,0),rgba(138,180,255,.2),transparent 70%);opacity:0;transition:opacity .6s}
+.c:hover::before{opacity:1}
+.c p{font-size:.95em}
+.r{opacity:0;transform:translateY(30px);filter:blur(8px);transition:opacity 1.1s var(--e),transform 1.4s var(--e),filter 1.1s var(--e),border-color .6s,box-shadow .6s,background .6s}
+.on .r{opacity:1;transform:none;filter:none;transition-delay:calc(.45s + var(--i,0)*.12s)}
+.rd .r{transition-delay:0s;transition-duration:.6s}
+.c:hover{transform:translateY(-6px);border-color:rgba(138,180,255,.5);box-shadow:0 26px 60px -26px rgba(94,234,212,.4)}
+.g{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--m,200px)),1fr))}
+.sp{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:center;margin-top:22px}
+.ch{display:flex;flex-wrap:wrap;gap:12px 28px;margin:24px 0 6px}
+.ch b{position:relative;padding:7px 15px;border:1px solid var(--ln);border-radius:99px;background:var(--cd);font-weight:400;font-size:.92em}
+.ch b:not(:last-child)::after{content:"→";position:absolute;right:-21px;top:50%;translate:0 -50%;color:var(--mu)}
+.ch b:last-child{background:var(--g);color:#06121a;border:0;font-weight:700}
+.tz{display:grid;gap:12px;margin-top:24px}
+.tz .c{border-left:3px solid var(--a)}
+.tz .c:nth-child(2){border-left-color:var(--b)}
+.tz .c:nth-child(3){border-left-color:var(--c)}
+.mp{width:100%;max-width:430px;margin:auto}
+.pg{transform-box:fill-box;transform-origin:center;animation:pg 2.6s ease-out infinite}
+@keyframes pg{from{transform:scale(.6);opacity:.8}to{transform:scale(2.8);opacity:0}}
+.rv{animation:fw 2.2s linear infinite}
+@keyframes fw{to{stroke-dashoffset:-28}}
+.sea{transform-box:fill-box;transform-origin:center;animation:br 7s ease-in-out infinite alternate}
+@keyframes br{to{transform:scale(1.05)}}
+.tr{display:flex;flex-direction:column;align-items:center;margin:26px 0 8px}
+.nd{position:relative;padding:10px 26px;border:1px solid var(--ln);border-radius:14px;background:var(--cd);font:700 1.15em var(--h);text-align:center}
+.nd small{display:block;font:400 .72em "PT Sans",sans-serif;color:var(--mu)}
+.nd+.nd{margin-top:26px}
+.nd+.nd::before{content:"";position:absolute;left:50%;bottom:100%;width:1px;height:26px;background:linear-gradient(var(--ln),var(--a))}
+.nd.hl{background:var(--g);background-size:220% 100%;color:#06121a;border:0}
+.nd.hl small{color:#1b3a44}
+.br{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:10px;width:100%;margin-top:28px}
+.br::before{content:"";position:absolute;left:0;right:0;top:-14px;height:1px;background:linear-gradient(90deg,transparent,var(--a),transparent)}
+.br .c{text-align:center;padding:12px 6px;font:700 1em var(--h)}
+.nt{display:grid;gap:10px;margin-top:20px}
+.nb{font:700 clamp(30px,3.9vw,50px)/1 var(--h);font-variant-numeric:tabular-nums;margin-bottom:8px}
+.tl{position:relative;display:grid;gap:14px;padding-left:26px;margin-top:22px}
+.tl::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--g);transform-origin:top;transform:scaleY(0);transition:transform 2.4s var(--e) .5s}
+.on .tl::before{transform:scaleY(1)}
+.it{display:grid;grid-template-columns:minmax(96px,150px) 1fr;gap:4px 18px;overflow:visible}
+.it::after{content:"";position:absolute;left:-26px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--a);box-shadow:0 0 14px var(--a)}
+.yr{font:700 1.2em/1.3 var(--h)}
+.sm{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));margin-top:22px;align-items:start}
+.pt{display:grid;gap:10px}
+.pt .c{padding:12px 16px 12px 44px}
+.pt .c::after{content:"✓";position:absolute;left:16px;top:11px;color:var(--a);font-weight:700}
+.src{font-size:.82em;color:var(--mu);line-height:1.5}
+.src li{margin:0 0 6px 16px}
+.cl{margin-top:24px;font:700 clamp(22px,3.4vw,38px)/1.2 var(--h)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;align-items:center;justify-content:center;gap:14px;padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px))}
+nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--ln);background:rgba(255,255,255,.06);color:var(--fg);font-size:26px;line-height:1;cursor:pointer;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .5s var(--e),background .5s,border-color .5s}
+nav button:hover{transform:scale(1.1);border-color:var(--b);background:rgba(138,180,255,.16)}
+nav button:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+#dots{display:flex;gap:8px;align-items:center}
+#dots i{width:8px;height:8px;border-radius:9px;background:rgba(255,255,255,.24);cursor:pointer;transition:width .8s var(--e),background .8s}
+#dots i.a{width:32px;background:var(--g)}
+#cn{min-width:58px;text-align:center;font-size:.85em;color:var(--mu);font-variant-numeric:tabular-nums}
+@media(max-width:560px){.it{grid-template-columns:1fr}#cn{display:none}}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+</style>
+</head>
+<body>
+<div class="bl b1"></div><div class="bl b2"></div><canvas id="bg"></canvas>
+<main id="deck">
+
+<section class="s"><div class="w">
+<p class="k r">Қазақстан тарихы, 10-сынып, БЖБ №2</p>
+<h1 class="r">Менің руымның паспорты<br><span class="t">Жақайым</span></h1>
+<p class="ld r">Шекті руының Арал жағалауын мекен еткен тармағы: шығу тегі, шежіресі, ата-мекені және белгілі тұлғалары.</p>
+<div class="au r"><span>Жоба авторы</span><b>Мирамбек Алихан</b></div>
+<p class="ht r">Бетті ауыстыру: ← → пернелері, сырғыту немесе төмендегі түймелер</p>
+</div></section>
+
+<section class="s"><div class="w">
+<p class="k r">Атауы, шығу тегі, символикасы</p>
+<h2 class="r">Жақайым — Кіші жүздегі <span class="t">Шекті руының</span> тармағы</h2>
+<div class="ch"><b class="r">Қазақ халқы</b><b class="r">Кіші жүз</b><b class="r">Алшын</b><b class="r">Әлімұлы</b><b class="r">Шекті</b><b class="r">Жақайым</b></div>
+<div class="tz">
+<div class="c r"><h3>Шығу тегі</h3><p>Жақайым — Әлімұлы бірлестігіндегі Шекті руының 8 бөлімінің бірі. Әлімұлы «Алты ата Әлім» деп те аталады.</p></div>
+<div class="c r"><h3>Ұраны</h3><p>Шектінің ұраны — «Бақтыбай». Әлімұлы руларының көне ұраны — «Дойт».</p></div>
+<div class="c r"><h3>Таңбасы және ортақ атауы</h3><p>Жақайым Шекті құрамында, сондықтан таңбасы Шектінің үш негізгі таңбасымен байланысты (дәл бейнесін ғылыми атласпен тексеру керек). Жақайымдар бір-бірін «Аққұдай» деп атайды.</p></div>
+</div></div></section>
+
+<section class="s"><div class="w">
+<p class="k r">Жер аумағы, ата-мекені</p>
+<h2 class="r">Ата-мекені — <span class="t">Арал теңізінің</span> жағалауы</h2>
+<div class="sp">
+<svg class="mp r" viewBox="0 0 320 230" role="img" aria-label="Арал теңізінің сызбасы">
+<defs><radialGradient id="sg" cx="50%" cy="45%"><stop offset="0" stop-color="#5eead4" stop-opacity=".55"/><stop offset="1" stop-color="#3a7bd5" stop-opacity=".12"/></radialGradient></defs>
+<path class="sea" d="M82 84C104 40 178 34 208 70c22 26 14 68-12 96-28 30-92 34-120 2C54 142 62 108 82 84z" fill="url(#sg)" stroke="#5eead4" stroke-opacity=".6"/>
+<path class="rv" d="M320 200C268 202 236 166 204 142" fill="none" stroke="#8ab4ff" stroke-width="2" stroke-dasharray="6 8"/>
+<circle class="pg" cx="205" cy="104" r="9" fill="#f5c27a"/><circle cx="205" cy="104" r="4.5" fill="#f5c27a"/>
+<g font-size="11" fill="#9aa4b8"><text x="104" y="112" fill="#eef2f8" font-size="13">Арал теңізі</text><text x="224" y="100" fill="#f5c27a">Ата-мекен</text><text x="236" y="196">Сырдария</text><text x="10" y="222" font-size="9.5">Сызба, масштабсыз</text></g>
+</svg>
+<div class="g">
+<div class="c r"><h3>Мекені</h3><p>Арал жағалауы — Жақайымның негізгі ата-мекені.</p></div>
+<div class="c r"><h3>Кәсібі</h3><p>Негізгі кәсібі — отырықшы балық аулау.</p></div>
+<div class="c r"><h3>Көшпелі бөлігі</h3><p>Халықтың бір бөлігі мал бағып көшіп-қонды.</p></div>
+<div class="c r"><h3>Арал апаты</h3><p>Теңіз тартылып, жақайымдар Қазақ КСР-інің әр өңіріне қоныс аударды.</p></div>
+</div></div>
+<p class="cap r">Кеңірек: Шекті Арал шығысында, Сырдария бойында, Дауқара көлі маңында көшіп жүрген; Әлімұлы Ырғыздан Қаратауға дейінгі аймақты мекендеген.</p>
+</div></section>
+
+<section class="s"><div class="w">
+<p class="k r">Шежіре</p>
+<h2 class="r"><span class="t">Әлімнен</span> Жақайымға дейін</h2>
+<div class="tr">
+<div class="nd r">Әлім<small>Әлімұлының атасы</small></div>
+<div class="nd r">Шекті<small>Жаманақ деп те аталады</small></div>
+<div class="nd hl r">Жақайым<small>алты тармақ</small></div>
+<div class="br"><div class="c r">Ақбура</div><div class="c r">Көкбура</div><div class="c r">Ағыс</div><div class="c r">Көгіс</div><div class="c r">Шыңғыс</div><div class="c r">Айдос</div></div>
+</div>
+<div class="nt">
+<div class="c r"><p>Сартай бидің желісі: Жақайым → Ақбура → Асан → Қосқұлақ → Байжан → Сартай (Б. Жүсіпов, 2021).</p></div>
+<div class="c r"><p>Шежіре нұсқалары әртүрлі: М. Тынышбаев Шектіні Арыс, Баубек, Жақайым деп үш бөлімге бөледі.</p></div>
+</div></div></section>
+
+<section class="s"><div class="w">
+<p class="k r">Сандық деректер</p>
+<h2 class="r">Сандар тілімен</h2>
+<div class="g" style="--m:150px;margin-top:24px">
+<div class="c r"><div class="nb t"><span class="n" data-to="6">0</span></div><p>Жақайымның тармағы</p></div>
+<div class="c r"><div class="nb t"><span class="n" data-to="8">0</span></div><p>Шектінің бөлімі</p></div>
+<div class="c r"><div class="nb t"><span class="n" data-to="140000">0</span></div><p>Шекті халқының қазіргі шамамен саны</p></div>
+<div class="c r"><div class="nb t"><span class="n" data-to="811900">0</span></div><p>Әлімұлының саны (2016 жыл)</p></div>
+</div>
+<p class="cap r">XX ғасыр басында Шекті шамамен 80 000 адам болған. Y-ДНК бойынша Жақайымның негізгі гаплотобы — C-Y15552, ол бүкіл Алшынға ортақ.</p>
+</div></section>
+
+<section class="s"><div class="w">
+<p class="k r">Белгілі тұлғалар және тарих жолы</p>
+<h2 class="r">Тұлғалар мен оқиғалар легі</h2>
+<div class="tl">
+<div class="c it r"><b class="yr t">1711</b><div><h3>Сартай Байжанұлы дүниеге келді</h3><p>Кіші жүздің белгілі биі, Шекті атынан сөйлеген; Жақайым ұрпағы.</p></div></div>
+<div class="c it r"><b class="yr t">1806</b><div><h3>Қоңыратты алу</h3><p>Шекті мен Төртқара Қоңырат қаласын алды.</p></div></div>
+<div class="c it r"><b class="yr t">1807–1888</b><div><h3>Есет Көтібарұлы</h3><p>Шекті көсемі, Хиуа мен Қоқан хандықтарына қарсы күрес жетекшісі.</p></div></div>
+<div class="c it r"><b class="yr t">1828–1914</b><div><h3>Жетес Қыстаубайұлы</h3><p>Арал өңіріндегі Жақайым тармағынан шыққан атақты би, шешен.</p></div></div>
+<div class="c it r"><b class="yr t">1960 жылдардан</b><div><h3>Арал апаты</h3><p>Теңіздің тартылуы жақайымдардың қоныс аударуына себеп болды.</p></div></div>
+</div></div></section>
+
+<section class="s"><div class="w">
+<p class="k r">Қорытынды</p>
+<h2 class="r">Рудың <span class="t">этногенездегі</span> рөлі</h2>
+<div class="sm">
+<div class="pt">
+<div class="c r"><p>Шекті арқылы Жақайым Кіші жүздің құрамына еніп, Арал мен Сырдария өңірін игеруге қатысты.</p></div>
+<div class="c r"><p>Шекті көсемдері Есет пен Жанқожа Хиуа мен Қоқан хандықтарына қарсы күресті басқарды.</p></div>
+<div class="c r"><p>Жетес пен Сартай секілді билер қазақтың билік-шешендік дәстүрін сақтады.</p></div>
+<div class="c r"><p>Арал апаты ата-мекенді өзгертті, ал шежіре мен ауыз әдебиеті рудың жадын сақтап келеді.</p></div>
+</div>
+<div class="r">
+<h3>Дереккөздер</h3>
+<ul class="src">
+<li>Уикипедия: Жақайым, Шекті, Әлімұлы, Жетес би мақалалары (орыс тіліндегі нұсқасы).</li>
+<li>Жүсіпов Б. (2021, 24 қараша). Жақайым Асанның желмая мінген Асанқайғыға қатысы бар ма? Informburo.kz.</li>
+<li>Баймуханов Н., Баимбетов Г. (2018). «Әлімұлы» бірлестігінің C-Y15552 гаплотобының ZQ5 субклады. Әл-Фараби атындағы ҚазҰУ Хабаршысы.</li>
+<li>ka3axu.ru: Шекті руы туралы мақала.</li>
+</ul>
+<p class="cap">Шежіре мен аңызды құжатты деректермен салыстырып тексеру қажет.</p>
+</div></div>
+<p class="cl r">Назарларыңызға рақмет! <span class="t">Мирамбек Алихан</span></p>
+</div></section>
+
+</main>
+<nav><button id="pv" aria-label="Алдыңғы">‹</button><div id="dots"></div><span id="cn"></span><button id="nx" aria-label="Келесі">›</button></nav>
+<script>
+const R=document.documentElement,RM=matchMedia('(prefers-reduced-motion:reduce)').matches,S=[...document.querySelectorAll('.s')],dt=document.getElementById('dots'),cn=document.getElementById('cn');
+let cur=-1,tm;
+S.forEach(s=>{s.querySelectorAll('.r').forEach((e,k)=>e.style.setProperty('--i',Math.min(k,14)));dt.insertAdjacentHTML('beforeend','<i></i>')});
+const dl=[...dt.children];
+dl.forEach((d,i)=>d.onclick=()=>go(i));
+function cnt(e){const to=+e.dataset.to,t0=performance.now()+1000;(function f(t){const k=Math.min(1,Math.max(0,(t-t0)/2400));e.textContent=Math.round(to*(k>=1?1:1-Math.pow(2,-10*k))).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f');if(k<1)requestAnimationFrame(f)})(t0)}
+function go(n){n=Math.max(0,Math.min(S.length-1,n));if(n===cur)return;S.forEach((s,i)=>{s.classList.toggle('on',i===n);s.classList.toggle('p',i<n);s.classList.remove('rd')});dl.forEach((d,i)=>d.classList.toggle('a',i===n));cn.textContent=String(n+1).padStart(2,'0')+' / '+String(S.length).padStart(2,'0');S[n].scrollTop=0;clearTimeout(tm);tm=setTimeout(()=>S[n].classList.add('rd'),3800);S[n].querySelectorAll('.n').forEach(cnt);cur=n}
+document.getElementById('pv').onclick=()=>go(cur-1);
+document.getElementById('nx').onclick=()=>go(cur+1);
+addEventListener('keydown',e=>{const k=e.key;if(k==='ArrowRight'||k==='PageDown')go(cur+1);else if(k==='ArrowLeft'||k==='PageUp')go(cur-1);else if(k==='Home')go(0);else if(k==='End')go(S.length-1)});
+let sx=0,sy=0;
+addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4)go(cur+(dx<0?1:-1))},{passive:true});
+const cv=document.getElementById('bg'),cx=cv.getContext('2d'),M={x:-999,y:-999},D=Math.min(devicePixelRatio||1,2);
+let W,H,P=[];
+function rs(){W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;cx.setTransform(D,0,0,D,0,0);P=Array.from({length:Math.round(Math.min(90,W*H/15000))},()=>{const a=Math.random()*6.283,v=.1+Math.random()*.25;return{x:Math.random()*W,y:Math.random()*H,bx:Math.cos(a)*v,by:Math.sin(a)*v,vx:0,vy:0,r:.6+Math.random()*1.5}})}
+function dr(){cx.clearRect(0,0,W,H);for(const p of P){const dx=p.x-M.x,dy=p.y-M.y,d=Math.hypot(dx,dy)||1;if(d<150){const f=(150-d)/150*.08;p.vx+=dx/d*f;p.vy+=dy/d*f}p.vx+=(p.bx-p.vx)*.015;p.vy+=(p.by-p.vy)*.015;p.x+=p.vx;p.y+=p.vy;if(p.x<-5)p.x=W+5;else if(p.x>W+5)p.x=-5;if(p.y<-5)p.y=H+5;else if(p.y>H+5)p.y=-5;cx.fillStyle='rgba(190,220,255,.6)';cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill()}
+for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<115){cx.strokeStyle='rgba(138,180,255,'+.17*(1-d/115)+')';cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+if(!RM)requestAnimationFrame(dr)}
+addEventListener('pointermove',e=>{M.x=e.clientX;M.y=e.clientY;R.style.setProperty('--mx',(e.clientX/W-.5)*2);R.style.setProperty('--my',(e.clientY/H-.5)*2);const c=e.target.closest&&e.target.closest('.c');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}},{passive:true});
+addEventListener('pointerup',e=>{if(e.pointerType==='touch'){M.x=M.y=-999}});
+addEventListener('resize',rs);
+rs();dr();
+setTimeout(()=>go(0),250);
+</script>
+</body>
+</html>
